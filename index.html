@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabung Pemerkasaan Digital PAK21 - SK Jaya Setia</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- SweetAlert2 for Interactive Popups -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fffbe1',
+                            100: '#fff3b8',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            primary: '#1e3a8a', // Royal Blue (Warna Lencana Sekolah)
+                            secondary: '#059669', // Emerald Green
+                            accent: '#f59e0b', // Bright Amber
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .gradient-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #0284c7 100%);
+        }
+        .pulse-button {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 15px rgba(245, 158, 11, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-300">
+
+    <!-- Bar Pengumuman Atas -->
+    <div class="bg-amber-400 text-slate-900 text-xs sm:text-sm font-bold py-2.5 px-4 text-center flex items-center justify-center gap-2 shadow-inner">
+        <span class="bg-red-600 text-white px-2.5 py-0.5 rounded-full text-[10px] uppercase font-extrabold tracking-wide">Kempen Sumbangan 2026</span>
+        <span>Projek Pemerkasaan Digital PAK21 SK Jaya Setia Kini Dibuka! Mari Bersama Merapatkan Jurang Digital Anak-Anak Kita.</span>
+    </div>
+
+    <!-- Bar Navigasi -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center text-white font-extrabold text-xl shadow-md border-2 border-amber-400">
+                    <i class="fa-solid fa-graduation-cap text-amber-400"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-slate-900 leading-tight">SK JAYA SETIA</h1>
+                    <p class="text-xs text-slate-500 font-semibold tracking-wider">PERSATUAN IBU BAPA DAN GURU (PIBG)</p>
+                </div>
+            </div>
+
+            <!-- Pautan Navigasi Komputer -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#pengenalan" class="hover:text-blue-900 transition">Latar Belakang</a>
+                <a href="#objektif" class="hover:text-blue-900 transition">Objektif</a>
+                <a href="#peruntukan" class="hover:text-blue-900 transition">Agihan Perkakasan</a>
+                <a href="#pakej-sumbangan" class="hover:text-blue-900 transition">Pilihan Penajaan</a>
+                <a href="#faq" class="hover:text-blue-900 transition">FAQ</a>
+            </nav>
+
+            <div>
+                <a href="#pakej-sumbangan" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-lg shadow-amber-500/30 transition transform hover:-translate-y-0.5 inline-flex items-center gap-2">
+                    <i class="fa-solid fa-heart text-red-200"></i>
+                    <span>Sumbang Sekarang</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bahagian Utama (Hero Section) -->
+    <section class="gradient-hero text-white relative overflow-hidden py-16 lg:py-24">
+        <!-- Corak Latar Belakang -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-amber-400/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Teks Hero -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-amber-300 font-medium text-xs sm:text-sm border border-white/20">
+                        <i class="fa-solid fa-microchip"></i>
+                        <span>Pendidikan Digital PAK21 & Dasar Pendidikan Digital (DPD)</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Projek Pemerkasaan Pembelajaran Digital <span class="text-amber-300 underline decoration-amber-400 decoration-wavy underline-offset-8">SK Jaya Setia</span>
+                    </h1>
+
+                    <p class="text-slate-100 text-base sm:text-lg max-w-2xl font-light leading-relaxed">
+                        Sumbangan anda membiayai pemasangan <strong class="text-amber-200 font-bold">Interactive Smart Board 86"</strong> dan <strong class="text-amber-200 font-bold">Smart TV 70" 4K</strong> di 18 buah bilik darjah & bilik khas demi manfaat <strong class="underline decoration-amber-300">300 orang murid</strong> dan <strong class="underline decoration-amber-300">27 orang guru</strong>.
+                    </p>
+
+                    <!-- Lencana Kepercayaan -->
+                    <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs font-medium text-blue-100">
+                        <span class="flex items-center gap-1.5 bg-blue-900/60 px-3 py-1.5 rounded-lg border border-blue-400/30">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> Anjuran Rasmi PIBG SK Jaya Setia
+                        </span>
+                        <span class="flex items-center gap-1.5 bg-blue-900/60 px-3 py-1.5 rounded-lg border border-blue-400/30">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> Teras 4 Dasar Pendidikan Digital (DPD)
+                        </span>
+                        <span class="flex items-center gap-1.5 bg-blue-900/60 px-3 py-1.5 rounded-lg border border-blue-400/30">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> Pelan Pendidikan Malaysia 2026-2035
+                        </span>
+                    </div>
+
+                    <!-- Butang Tindakan Utama -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#pakej-sumbangan" class="w-full sm:w-auto bg-amber-400 hover:bg-amber-500 text-slate-900 font-extrabold text-base px-8 py-4 rounded-2xl shadow-xl shadow-amber-500/20 transition transform hover:-translate-y-1 text-center pulse-button flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-hand-holding-heart text-red-600 text-xl"></i>
+                            <span>Hulurkan Sumbangan Sekarang</span>
+                        </a>
+                        <a href="#pengenalan" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-semibold text-base px-6 py-4 rounded-2xl border border-white/30 transition text-center backdrop-blur-sm">
+                            Lihat Kertas Kerja
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kad Kemajuan Kutipan Dana Sebenar -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 text-slate-800 shadow-2xl border border-slate-100 relative">
+                        <div class="absolute -top-3 right-6 bg-emerald-500 text-white font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-wider shadow-md">
+                            Kempen Aktif 2026
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-1">Status Tabung Digital Sekolah</h3>
+                        <p class="text-xs text-slate-500 mb-6">Sasaran Dana Rasmi Kertas Kerja PIBG SK Jaya Setia</p>
+
+                        <!-- Jumlah Terkumpul vs Sasaran -->
+                        <div class="mb-4">
+                            <div class="flex items-baseline justify-between mb-1">
+                                <span class="text-3xl sm:text-4xl font-extrabold text-blue-900">RM 38,500</span>
+                                <span class="text-xs sm:text-sm font-semibold text-slate-500">Sasaran: <strong class="text-slate-800">RM 84,897</strong></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-4 overflow-hidden p-0.5 border border-slate-200">
+                                <div class="bg-gradient-to-r from-amber-400 to-emerald-500 h-full rounded-full transition-all duration-1000 font-bold text-[10px] text-white text-center leading-none flex items-center justify-end pr-2" style="width: 45%;">
+                                    45%
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ringkasan Statistik -->
+                        <div class="grid grid-cols-3 gap-2 py-4 border-y border-slate-100 text-center my-4">
+                            <div>
+                                <p class="text-[11px] text-slate-500 font-medium">Bilik Terlibat</p>
+                                <p class="text-base sm:text-lg font-bold text-slate-800">18 Bilik</p>
+                            </div>
+                            <div>
+                                <p class="text-[11px] text-slate-500 font-medium">Smart Board 86"</p>
+                                <p class="text-base sm:text-lg font-bold text-blue-700">3 Unit</p>
+                            </div>
+                            <div>
+                                <p class="text-[11px] text-slate-500 font-medium">Smart TV 70"</p>
+                                <p class="text-base sm:text-lg font-bold text-amber-600">15 Unit</p>
+                            </div>
+                        </div>
+
+                        <!-- Nota Tempoh Kempen -->
+                        <div class="bg-blue-50 border border-blue-100 rounded-xl p-3 flex items-start gap-2.5 mb-6">
+                            <i class="fa-solid fa-calendar-check text-blue-600 text-base mt-0.5"></i>
+                            <p class="text-xs text-blue-900 leading-relaxed">
+                                <strong>Tempoh Kempen:</strong> 26 Jun 2026 – 30 September 2026. Pemasangan dilaksanakan semasa cuti persekolahan.
+                            </p>
+                        </div>
+
+                        <a href="#pakej-sumbangan" class="block w-full bg-blue-900 hover:bg-blue-800 text-white font-bold text-center py-3.5 rounded-xl shadow-md transition">
+                            Pilih Pakej Penajaan
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Ringkasan Alatan Kertas Kerja -->
+    <section class="py-12 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-100">
+                    <div class="w-12 h-12 bg-amber-400 text-slate-900 rounded-2xl flex items-center justify-center mx-auto mb-3 font-bold text-xl shadow-md">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900">3 Smart Board 86"</h4>
+                    <p class="text-xs text-slate-500 mt-1">Interaktif skrin sentuh di Bilik Smart & Prasekolah</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-blue-50/60 border border-blue-100">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-3 font-bold text-xl shadow-md">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900">15 Smart TV 70" 4K</h4>
+                    <p class="text-xs text-slate-500 mt-1">Bilik Darjah Thn 1-6 & Bilik Khas (Sains, Seni, RBT dll)</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-100">
+                    <div class="w-12 h-12 bg-emerald-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-3 font-bold text-xl shadow-md">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900">Aplikasi AI & DELIMa</h4>
+                    <p class="text-xs text-slate-500 mt-1">Pengajaran pedagogi interaktif berasaskan data</p>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-purple-50/60 border border-purple-100">
+                    <div class="w-12 h-12 bg-purple-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-3 font-bold text-xl shadow-md">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900">18 Set Pendawaian</h4>
+                    <p class="text-xs text-slate-500 mt-1">Bracket keselamatan, kabel HDMI & punca kuasa baharu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Pengenalan / Latar Belakang Kertas Kerja -->
+    <section id="pengenalan" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 relative">
+                    <!-- Kad Gambar Papan Pintar -->
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1000&q=80" alt="[Gambar Papan Pintar Interaktif Bilik Darjah]" class="w-full h-80 sm:h-96 object-cover opacity-90">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent p-6 flex flex-col justify-end">
+                            <span class="bg-amber-400 text-slate-900 font-bold text-xs px-3 py-1 rounded-full w-max mb-2">Transformasi Pembelajaran PAK21</span>
+                            <h4 class="text-white font-bold text-lg">Papan Pintar & Smart TV Dalam Pembelajaran</h4>
+                            <p class="text-slate-300 text-xs">Pendidikan digital visual resolusi tinggi untuk murid SK Jaya Setia.</p>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-full h-full bg-blue-900/10 rounded-3xl -z-10 transform rotate-2"></div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-blue-100 text-blue-900 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-file-invoice"></i> Latar Belakang Projek Rasmi
+                    </div>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        Mengapa SK Jaya Setia Memerlukan <span class="text-blue-900">Papan Pintar & Smart TV?</span>
+                    </h2>
+
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Pada masa kini, kekangan fizikal papan tulis tradisional dan kos penyelenggaraan yang tinggi bagi projektor biasa (seperti penggantian lampu) menjadi halangan utama kelancaran Pengajaran dan Pemudahcaraan (PdPC).
+                    </p>
+
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Pelaksanaan projek ini merupakan langkah proaktif PIBG bersama pentadbiran sekolah dalam menyahut seruan <strong class="text-slate-800">Dasar Pendidikan Digital (DPD) KPM</strong> dan <strong class="text-blue-900">Rancangan Pendidikan Malaysia 2026-2035</strong> bagi merapatkan jurang digital murid kawasan semi-bandar/luar bandar.
+                    </p>
+
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <div class="p-2 bg-emerald-100 text-emerald-700 rounded-lg text-sm mt-0.5"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">Pemanfaatan Portal DELIMa & Kecerdasan Buatan (AI)</h5>
+                                <p class="text-xs text-slate-500">Membolehkan guru memaparkan modul interaktif global dan penggunaan AI terus di dalam kelas.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="p-2 bg-emerald-100 text-emerald-700 rounded-lg text-sm mt-0.5"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h5 class="font-bold text-slate-900 text-sm">300 Murid & 27 Guru Menerima Manfaat</h5>
+                                <p class="text-xs text-slate-500">Mencakupi seluruh warga sekolah bermula dari Prasekolah hingga Tahun 6.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Objektif Rasmi -->
+    <section id="objektif" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="bg-amber-100 text-amber-800 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Matlamat Kertas Kerja</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">4 Objektif Utama Projek Digital</h2>
+                <p class="text-slate-500 mt-3 text-sm sm:text-base">Mewujudkan ekosistem digital mampan demi melahirkan generasi fasih digital.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                    <div class="w-14 h-14 bg-blue-900 text-amber-400 rounded-2xl flex items-center justify-center font-black text-2xl mb-6 group-hover:scale-110 transition">
+                        01
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Infrastruktur Digital Mampan</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Menyediakan infrastruktur digital yang kondusif, interaktif, dan selaras dengan Teras 4 Dasar Pendidikan Digital (DPD) KPM.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                    <div class="w-14 h-14 bg-emerald-600 text-white rounded-2xl flex items-center justify-center font-black text-2xl mb-6 group-hover:scale-110 transition">
+                        02
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Tingkat Kefahaman & Fokus Murid</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Meningkatkan tahap kefahaman, fokus, dan penglibatan aktif murid dalam PdPC menerusi elemen visual dan multimedia interaktif 4K.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-2xl flex items-center justify-center font-black text-2xl mb-6 group-hover:scale-110 transition">
+                        03
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Rapatkan Jurang Digital</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Merapatkan jurang teknologi murid semi-bandar dengan menyediakan akses inklusif sejajar Rancangan Pendidikan Malaysia 2026-2035.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                    <div class="w-14 h-14 bg-purple-600 text-white rounded-2xl flex items-center justify-center font-black text-2xl mb-6 group-hover:scale-110 transition">
+                        04
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Kompetensi Digital Pendidik</h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Membantu barisan pendidik meningkatkan kemahiran digital secara praktikal menerusi aplikasi AI dan pengajaran berasaskan data.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Agihan Perkakasan Mengikut Bilik Kertas Kerja -->
+    <section id="peruntukan" class="py-16 sm:py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Perincian Cadangan Lokasi Pemasangan</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Agihan 18 Unit Perkakasan Smart</h2>
+                </div>
+                <p class="text-slate-400 text-xs sm:text-sm max-w-md mt-4 md:mt-0">
+                    Sumbangan anda diagihkan secara telus seperti yang diluluskan dalam kertas cadangan mesyuarat PIBG.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Smart Board 86" -->
+                <div class="bg-slate-800 border-2 border-amber-400/40 p-6 rounded-3xl relative">
+                    <span class="bg-amber-400 text-slate-900 text-[10px] font-black px-3 py-1 rounded-full uppercase absolute top-4 right-4">3 Unit Utama</span>
+                    <div class="w-12 h-12 bg-amber-400 text-slate-900 rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                        <i class="fa-solid fa-chalkboard"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Interactive Smart Board 86"</h3>
+                    <p class="text-xs text-slate-400 mb-4">Dilengkapi perisian pendidikan built-in & skrin sentuhan interaktif.</p>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-700 pt-3">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-amber-400"></i> 1 Unit di Bilik Khas Smart Classroom</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-amber-400"></i> 2 Unit di Bilik Prasekolah</li>
+                    </ul>
+                </div>
+
+                <!-- Smart TV 70" Bilik Darjah -->
+                <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl">
+                    <span class="bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase absolute top-4 right-4">10 Unit</span>
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                        <i class="fa-solid fa-display"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Smart TV 70" Bilik Darjah</h3>
+                    <p class="text-xs text-slate-400 mb-4">Televisyen Pintar UHD 4K untuk bilik darjah standard.</p>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-700 pt-3">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-blue-400"></i> 10 Unit untuk Bilik Darjah Tahun 1 hingga Tahun 6</li>
+                    </ul>
+                </div>
+
+                <!-- Smart TV 70" Bilik Khas -->
+                <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl">
+                    <span class="bg-emerald-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase absolute top-4 right-4">5 Unit</span>
+                    <div class="w-12 h-12 bg-emerald-600 text-white rounded-xl flex items-center justify-center font-bold text-xl mb-4">
+                        <i class="fa-solid fa-flask"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Smart TV 70" Bilik Khas</h3>
+                    <p class="text-xs text-slate-400 mb-4">Sokongan PdPC amali dan khas berasaskan multimedia.</p>
+                    <ul class="space-y-2 text-xs text-slate-300 border-t border-slate-700 pt-3">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-emerald-400"></i> 1 Unit di Bilik Sains</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-emerald-400"></i> 1 Unit di Bilik Seni</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-emerald-400"></i> 1 Unit di Bilik Pemulihan</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-circle-dot text-emerald-400 mt-1"></i> 1 Unit di Bilik J-QAF & 1 Unit di Bilik RBT</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Kalkulator Impak Interaktif -->
+    <section class="py-12 bg-amber-400 text-slate-900">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+            <h3 class="text-xl sm:text-2xl font-extrabold mb-2">Kalkulator Impak Sumbangan Anda</h3>
+            <p class="text-slate-800 text-xs sm:text-sm mb-6">Ukur bagaimana sumbangan anda secara langsung membantu pembelian perkakasan digital sekolah:</p>
+            
+            <div class="bg-white rounded-2xl p-6 shadow-xl text-left max-w-2xl mx-auto">
+                <label class="block text-xs font-bold text-slate-700 mb-2 uppercase">Gelongsor Nilai Sumbangan Anda (RM):</label>
+                <input type="range" id="impactSlider" min="30" max="12000" step="10" value="300" class="w-full accent-blue-900 cursor-pointer h-2 bg-slate-200 rounded-lg">
+                
+                <div class="flex items-center justify-between mt-4">
+                    <span class="text-2xl font-extrabold text-blue-900" id="impactAmount">RM 300</span>
+                    <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full text-xs font-bold" id="impactBadge">Penaja Pendawaian 1 Bilik</span>
+                </div>
+
+                <div class="mt-4 p-4 bg-slate-50 rounded-xl border border-slate-200">
+                    <p class="text-xs sm:text-sm text-slate-700" id="impactDescription">
+                        Sumbangan RM300 anda menaja penuh kos pendawaian, punca kuasa baharu, kabel HDMI & wall bracket untuk 1 buah bilik darjah!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilihan Pakej Sumbangan Utama -->
+    <section id="pakej-sumbangan" class="py-16 sm:py-24 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="bg-red-100 text-red-700 px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider">Pilihan Pakej Penaja</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Sertai Misi Kebaikan Ini Hari Ini</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Pilih pakej sumbangan yang dihasratkan. Pihak PIBG menyediakan pengeluaran resit rasmi untuk setiap sumbangan yang diterima.
+                </p>
+            </div>
+
+            <!-- Petak Pilihan Sumbangan -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Pakej 1: RM 30 -->
+                <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-amber-400 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-slate-100 text-slate-700 font-bold text-xs px-3 py-1 rounded-full uppercase">Pakej 01</span>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mt-3">Sumbang RM 30</h3>
+                        <p class="text-amber-600 font-bold text-xs mt-1">Penyumbang Kasih Digital</p>
+                        <p class="text-slate-500 text-xs mt-3 leading-relaxed">
+                            Membantu penyediaan bahan sokongan multimedia & perisian aplikasi pengajaran interaktif.
+                        </p>
+                    </div>
+                    <button onclick="openDonateModal('RM 30 - Penyumbang Kasih Digital', 30)" class="mt-6 w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-3 rounded-xl transition text-sm flex items-center justify-center gap-2">
+                        <span>Pilih RM 30</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Pakej 2: RM 50 -->
+                <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-amber-400 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-slate-100 text-slate-700 font-bold text-xs px-3 py-1 rounded-full uppercase">Pakej 02</span>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mt-3">Sumbang RM 50</h3>
+                        <p class="text-emerald-600 font-bold text-xs mt-1">Penyumbang Harapan PAK21</p>
+                        <p class="text-slate-500 text-xs mt-3 leading-relaxed">
+                            Menampung sebahagian kos kabel HDMI berkecekapan tinggi & peranti penyambung paparan.
+                        </p>
+                    </div>
+                    <button onclick="openDonateModal('RM 50 - Penyumbang Harapan PAK21', 50)" class="mt-6 w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-3 rounded-xl transition text-sm flex items-center justify-center gap-2">
+                        <span>Pilih RM 50</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Pakej 3: RM 100 -->
+                <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-amber-400 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-slate-100 text-slate-700 font-bold text-xs px-3 py-1 rounded-full uppercase">Pakej 03</span>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mt-3">Sumbang RM 100</h3>
+                        <p class="text-blue-600 font-bold text-xs mt-1">Penyumbang Bintang Sekolah</p>
+                        <p class="text-slate-500 text-xs mt-3 leading-relaxed">
+                            Menyokong tabung latihan pemantapan digital guru untuk mengendalikan teknologi AI & DELIMa.
+                        </p>
+                    </div>
+                    <button onclick="openDonateModal('RM 100 - Penyumbang Bintang Sekolah', 100)" class="mt-6 w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-3 rounded-xl transition text-sm flex items-center justify-center gap-2">
+                        <span>Pilih RM 100</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Pakej 4: RM 300 (Menaja Penuh 1 Bilik Pendawaian) -->
+                <div class="bg-white rounded-3xl p-6 border-2 border-blue-200 hover:border-amber-400 shadow-sm hover:shadow-xl transition flex flex-col justify-between relative">
+                    <span class="absolute -top-3 right-6 bg-blue-600 text-white font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">Popular</span>
+                    <div>
+                        <span class="bg-blue-100 text-blue-800 font-bold text-xs px-3 py-1 rounded-full uppercase">Pakej 04</span>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mt-3">Sumbang RM 300</h3>
+                        <p class="text-blue-600 font-bold text-xs mt-1">Penaja Pendawaian 1 Bilik</p>
+                        <p class="text-slate-500 text-xs mt-3 leading-relaxed">
+                            Menaja kos penuh bracket dinding keselamatan, pendawaian elektrik baharu & kabel HDMI untuk 1 bilik darjah.
+                        </p>
+                    </div>
+                    <button onclick="openDonateModal('RM 300 - Penaja Pendawaian 1 Bilik', 300)" class="mt-6 w-full bg-blue-900 hover:bg-blue-800 text-white font-bold py-3 rounded-xl transition text-sm flex items-center justify-center gap-2 shadow-md">
+                        <span>Pilih RM 300</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Pakej 5: RM 1,000 -->
+                <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-amber-400 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <span class="bg-slate-100 text-slate-700 font-bold text-xs px-3 py-1 rounded-full uppercase">Pakej 05</span>
+                        <h3 class="text-2xl font-extrabold text-slate-900 mt-3">Sumbang RM 1,000</h3>
+                        <p class="text-rose-600 font-bold text-xs mt-1">Penaja Utama Rangkaian</p>
+                        <p class="text-slate-500 text-xs mt-3 leading-relaxed">
+                            Menaja dana pembekalan infrastruktur peranti dan pelayan rangkaian pembelajaran sekolah.
+                        </p>
+                    </div>
+                    <button onclick="openDonateModal('RM 1,000 - Penaja Utama Rangkaian', 1000)" class="mt-6 w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-3 rounded-xl transition text-sm flex items-center justify-center gap-2">
+                        <span>Pilih RM 1,000</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Pakej 6: RM 2,900 (1 Unit Smart TV + Pemasangan) - UTAMA -->
+                <div class="bg-gradient-to-br from-amber-500 via-amber-600 to-amber-700 text-white rounded-3xl p-6 border-2 border-amber-300 shadow-xl hover:shadow-2xl transition flex flex-col justify-between relative transform lg:-translate-y-2">
+                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-red-600 text-white font-extrabold text-[11px] px-4 py-1 rounded-full uppercase tracking-wider shadow-md">
+                        ⭐ Pakej Penaja Eksklusif ⭐
+                    </span>
+                    <div>
+                        <span class="bg-black/20 text-amber-200 font-bold text-xs px-3 py-1 rounded-full uppercase">Pakej 06</span>
+                        <h3 class="text-2xl font-black mt-3">Sumbang RM 2,900</h3>
+                        <p class="text-amber-100 font-extrabold text-xs mt-1">1 Unit Smart TV 70" + Pemasangan Lengkap</p>
+                        
+                        <div class="my-4 bg-white/10 backdrop-blur-md p-3 rounded-xl text-xs space-y-1.5 border border-white/20">
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-star text-amber-300"></i> Smart TV 70" UHD 4K Terus Ke Bilik Darjah</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-star text-amber-300"></i> Termasuk Wall Bracket & Pendawaian (RM 300)</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-star text-amber-300"></i> Nama Penaja Dipapar Pada Plak Bilik Darjah!</p>
+                        </div>
+                    </div>
+                    <button onclick="openDonateModal('RM 2,900 - 1 Unit Smart TV dengan Pemasangan', 2900)" class="mt-4 w-full bg-slate-900 hover:bg-black text-amber-400 font-extrabold py-3.5 rounded-xl transition text-sm flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-solid fa-award"></i>
+                        <span>Taja 1 Unit Smart TV (RM 2,900)</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Pilihan Amaun Bebas -->
+            <div class="mt-12 bg-white rounded-2xl p-6 max-w-2xl mx-auto border border-slate-200 shadow-sm text-center">
+                <h4 class="font-bold text-slate-800 text-base">Ingin Menyumbang Amaun Lain?</h4>
+                <p class="text-xs text-slate-500 mt-1 mb-4">Seikhlas hati anda, tiada jumlah yang terlalu kecil dalam usaha murni ini.</p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
+                    <div class="relative w-full">
+                        <span class="absolute left-3 top-3 text-slate-400 font-bold text-sm">RM</span>
+                        <input type="number" id="customAmountInput" placeholder="Masukkan amaun (e.g. 200)" class="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:border-blue-900">
+                    </div>
+                    <button onclick="submitCustomAmount()" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition whitespace-nowrap">
+                        Sumbang Amaun
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Maklumat Perbankan Rasmi PIBG -->
+    <section class="py-16 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="bg-gradient-to-r from-blue-900 to-slate-900 text-white p-8 sm:p-10 rounded-3xl shadow-xl relative overflow-hidden">
+                <div class="grid md:grid-cols-2 gap-8 items-center relative z-10">
+                    <div>
+                        <span class="bg-amber-400 text-slate-900 font-bold text-[11px] px-3 py-1 rounded-full uppercase">Pindahan Bank Rasmi</span>
+                        <h3 class="text-2xl font-extrabold mt-3">Akaun Rasmi PIBG SK Jaya Setia</h3>
+                        <p class="text-slate-300 text-xs mt-2 leading-relaxed">
+                            Semua sumbangan dikendalikan secara telus dan diuruskan terus menerusi akaun rasmi PIBG SK Jaya Setia.
+                        </p>
+
+                        <div class="mt-6 space-y-3">
+                            <div class="bg-white/10 p-3 rounded-xl border border-white/10 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] text-slate-400 uppercase font-bold">Nama Bank</p>
+                                    <p class="text-sm font-bold text-amber-300">BANK ISLAM MALAYSIA BERHAD</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white/10 p-3 rounded-xl border border-white/10 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] text-slate-400 uppercase font-bold">Nombor Akaun PIBG</p>
+                                    <p class="text-base font-mono font-bold tracking-wider text-white" id="accNumber">12038010049281</p>
+                                </div>
+                                <button onclick="copyAccNumber()" class="bg-amber-400 hover:bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1.5 rounded-lg transition flex items-center gap-1">
+                                    <i class="fa-regular fa-copy"></i> Salin
+                                </button>
+                            </div>
+
+                            <div class="bg-white/10 p-3 rounded-xl border border-white/10">
+                                <p class="text-[10px] text-slate-400 uppercase font-bold">Rujukan Penerima (Reference)</p>
+                                <p class="text-xs font-semibold text-emerald-300">DIGITAL PAK21 SKJS</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Papan QR DuitNow -->
+                    <div class="text-center bg-white p-6 rounded-2xl text-slate-800 shadow-md">
+                        <span class="bg-pink-100 text-pink-700 text-[10px] font-extrabold px-3 py-1 rounded-full uppercase">Imbas QR DuitNow</span>
+                        <div class="w-44 h-44 bg-slate-100 border-2 border-dashed border-slate-300 mx-auto my-3 rounded-xl flex flex-col items-center justify-center p-2">
+                            <i class="fa-solid fa-qrcode text-6xl text-slate-800"></i>
+                            <p class="text-[10px] font-bold text-slate-500 mt-2">DuitNow QR PIBG</p>
+                        </div>
+                        <p class="text-xs text-slate-600 font-medium">Imbas menggunakan mana-mana perbankan dalam talian atau e-Wallet di Malaysia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soalan Lazim (FAQ) -->
+    <section id="faq" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12">
+                <span class="bg-slate-200 text-slate-800 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Soalan Lazim</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Maklumat Mengenai Pengurusan Kutipan</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-white p-5 rounded-2xl border border-slate-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>Adakah kutipan ini mendapat kelulusan Jabatan Pendidikan Negeri (JPN)?</span>
+                        <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-slate-500"></i></span>
+                    </summary>
+                    <p class="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Ya. Projek ini dilaksanakan mengikut Fasa Kelulusan dengan mengemukakan kertas kerja permohonan kebenaran bertulis daripada JPN Selangor mengikut Surat Pekeliling Ikhtisas (SPI) dan garis panduan sedia ada.
+                    </p>
+                </details>
+
+                <details class="group bg-white p-5 rounded-2xl border border-slate-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>Bila fasa pemasangan perkakasan digital ini akan dibuat?</span>
+                        <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-slate-500"></i></span>
+                    </summary>
+                    <p class="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Tempoh kempen pengumpulan dana berlangsung dari 26 Jun 2026 hingga 30 September 2026. Fasa perolehan dan pemasangan fizikal di 18 buah bilik akan dilaksanakan semasa cuti akhir tahun persekolahan 2026.
+                    </p>
+                </details>
+
+                <details class="group bg-white p-5 rounded-2xl border border-slate-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>Bolehkah syarikat korporat memohon resit rasmi sumbangan?</span>
+                        <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-slate-500"></i></span>
+                    </summary>
+                    <p class="mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Boleh. Bendahari PIBG SK Jaya Setia akan mengeluarkan resit rasmi penerimaan sumbangan untuk tujuan dokumentasi atau pelepasan cukai (mengikut terma semasa).
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kaki Laman (Footer) -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+            <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">SK JAYA SETIA</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Projek Pemerkasaan Pembelajaran Digital PAK21 melalui Pembelian Smart Board & Smart TV.<br>
+                        Peringkat Sesi Persekolahan 2026.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">Hubungi PIBG SK Jaya Setia</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed space-y-1">
+                        <i class="fa-solid fa-envelope mr-2 text-amber-400"></i> skjayasetia@moe.edu.my<br>
+                        <i class="fa-solid fa-phone mr-2 text-amber-400"></i> +60 12-345 6789 (YDP PIBG)<br>
+                        <i class="fa-solid fa-location-dot mr-2 text-amber-400"></i> SK Jaya Setia, Selangor.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">Sokong Usaha Kami</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed mb-3">
+                        Setinggi-tinggi penghargaan atas sumbangan ikhlas demi masa depan anak-anak kita.
+                    </p>
+                    <div class="flex justify-center sm:justify-start gap-3">
+                        <a href="#" class="w-8 h-8 bg-slate-800 hover:bg-amber-400 hover:text-slate-900 rounded-lg flex items-center justify-center text-xs transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-8 h-8 bg-slate-800 hover:bg-amber-400 hover:text-slate-900 rounded-lg flex items-center justify-center text-xs transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-slate-500">
+                <p>&copy; 2026 Persatuan Ibu Bapa dan Guru (PIBG) SK Jaya Setia. Hak Cipta Terpelihara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Sumbangan Interactive -->
+    <div id="donateModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white w-full max-w-lg rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100 relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeDonateModal()" class="absolute top-4 right-4 w-8 h-8 bg-slate-100 hover:bg-slate-200 rounded-full flex items-center justify-center text-slate-600 transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center mb-6">
+                <span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-3 py-1 rounded-full uppercase">Niat Sumbangan</span>
+                <h3 class="text-xl font-extrabold text-slate-900 mt-1" id="modalPakejTitle">Pakej Penajaan</h3>
+                <p class="text-xs text-slate-500 mt-0.5">Sila isikan maklumat ringkas di bawah untuk rekod rasmi resit PIBG.</p>
+            </div>
+
+            <form id="donationForm" onsubmit="handleFormSubmit(event)" class="space-y-4 text-left">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Nama Penuh Penyumbang / Syarikat *</label>
+                    <input type="text" required placeholder="Contoh: Ahmad Bin Razak / Syarikat Bina Sdn Bhd" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-xs focus:outline-none focus:border-blue-900">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">No. Telefon WhatsApp *</label>
+                    <input type="tel" required placeholder="Contoh: 0123456789" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-xs focus:outline-none focus:border-blue-900">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">E-mel (Untuk Penghantaran Resit Opsional)</label>
+                    <input type="email" placeholder="nama@gmail.com" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-xs focus:outline-none focus:border-blue-900">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Amaun Sumbangan (RM)</label>
+                    <input type="number" id="modalAmount" readonly class="w-full px-3.5 py-2.5 bg-slate-200 border border-slate-300 rounded-xl text-xs font-bold text-blue-900">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Niat / Catatan (Opsional)</label>
+                    <textarea rows="2" placeholder="Semoga projek pemerkasaan digital ini memberi manfaat buat anak-anak..." class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-xs focus:outline-none focus:border-blue-900"></textarea>
+                </div>
+
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white font-extrabold py-3.5 rounded-xl text-sm shadow-lg transition">
+                        Sahkan & Teruskan Ke Pindahan Bank
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Skrip Interaktif -->
+    <script>
+        // Pengendali Gelongsor Impak (Impact Slider)
+        const impactSlider = document.getElementById('impactSlider');
+        const impactAmount = document.getElementById('impactAmount');
+        const impactBadge = document.getElementById('impactBadge');
+        const impactDescription = document.getElementById('impactDescription');
+
+        impactSlider.addEventListener('input', function() {
+            const val = parseInt(this.value);
+            impactAmount.textContent = `RM ${val.toLocaleString()}`;
+
+            if (val < 100) {
+                impactBadge.textContent = 'Penyumbang Kasih';
+                impactDescription.textContent = `RM ${val} anda menyokong perisian aplikasi & modul interaktif digital.`;
+            } else if (val < 300) {
+                impactBadge.textContent = 'Penyumbang Harapan';
+                impactDescription.textContent = `RM ${val} anda menampung kos peranti penyambung & kabel HDMI resolusi tinggi.`;
+            } else if (val < 1000) {
+                impactBadge.textContent = 'Penaja Pendawaian 1 Bilik';
+                impactDescription.textContent = `RM ${val} anda menaja penuh kos wall bracket, pendawaian & punca kuasa baharu untuk 1 bilik darjah!`;
+            } else if (val < 2900) {
+                impactBadge.textContent = 'Penaja Utama Rangkaian';
+                impactDescription.textContent = `RM ${val} anda menyumbang kepada dana perkakasan digital & rangkaian sekolah.`;
+            } else if (val < 11999) {
+                impactBadge.textContent = 'Penaja Full Smart TV 70"';
+                impactDescription.textContent = `RM ${val} menaja penuh 1 unit Smart TV 70" UHD 4K berserta pemasangan lengkap!`;
+            } else {
+                impactBadge.textContent = 'Penaja Utama Interactive Smart Board 86"';
+                impactDescription.textContent = `Syabas! RM ${val} menaja penuh 1 Unit Interactive Smart Board 86" berserta perisian built-in!`;
+            }
+        });
+
+        // Salin Nombor Akaun
+        function copyAccNumber() {
+            const acc = document.getElementById('accNumber').innerText;
+            navigator.clipboard.writeText(acc);
+            Swal.fire({
+                icon: 'success',
+                title: 'Disalin!',
+                text: 'Nombor akaun PIBG Bank Islam telah disalin.',
+                timer: 2000,
+                showConfirmButton: false
+            });
+        }
+
+        // Pengendalian Modal
+        function openDonateModal(pakejName, amount) {
+            document.getElementById('modalPakejTitle').textContent = pakejName;
+            document.getElementById('modalAmount').value = amount;
+            const modal = document.getElementById('donateModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeDonateModal() {
+            const modal = document.getElementById('donateModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitCustomAmount() {
+            const val = document.getElementById('customAmountInput').value;
+            if (!val || val <= 0) {
+                Swal.fire({
+                    icon: 'warning',
+                    title: 'Sila masukkan amaun',
+                    text: 'Sila masukkan amaun sumbangan yang sah.',
+                    confirmButtonColor: '#1e3a8a'
+                });
+                return;
+            }
+            openDonateModal(`Sumbangan Khas (RM ${val})`, val);
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const amount = document.getElementById('modalAmount').value;
+
+            closeDonateModal();
+
+            Swal.fire({
+                icon: 'success',
+                title: 'Terima Kasih Atas Niat Murni Anda!',
+                html: `
+                    <p class="text-sm">Sila buat pindahan perbankan sebanyak <strong class="text-blue-900">RM ${amount}</strong> ke akaun rasmi PIBG SK Jaya Setia:</p>
+                    <div class="my-3 p-3 bg-slate-100 rounded-xl text-left text-xs font-mono">
+                        <strong>Bank:</strong> Bank Islam Malaysia Berhad<br>
+                        <strong>No. Akaun:</strong> 12038010049281<br>
+                        <strong>Rujukan:</strong> DIGITAL PAK21 SKJS
+                    </div>
+                    <p class="text-xs text-slate-500">Sila simpan resit pindahan anda untuk dikemukakan kepada Pihak PIBG bagi pengeluaran resit rasmi.</p>
+                `,
+                confirmButtonText: 'Selesai & Muat Turun Butiran',
+                confirmButtonColor: '#f59e0b'
+            });
+        }
+    </script>
+</body>
+</html>
